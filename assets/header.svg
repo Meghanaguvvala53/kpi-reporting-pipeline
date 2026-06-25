@@ -1,0 +1,46 @@
+<svg width="800" height="190" viewBox="0 0 800 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="kpi-reporting-pipeline header">
+  <title>kpi-reporting-pipeline</title>
+  <rect width="800" height="190" rx="12" fill="#0f172a"/>
+  <rect x="0" y="0" width="5" height="190" rx="2" fill="#2563EB"/>
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#fff" stroke-width="0.15" opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="190" rx="12" fill="url(#g)"/>
+
+  <text x="38" y="62" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="34" font-weight="700" fill="#f8fafc">kpi-reporting-pipeline</text>
+  <text x="40" y="92" font-family="-apple-system,Segoe UI,sans-serif" font-size="14" fill="#94a3b8">SQL metric views · automated Excel + HTML reports · weekly email digest</text>
+
+  <!-- pill tags -->
+  <rect x="40" y="112" width="54" height="24" rx="12" fill="#2563EB" opacity="0.2"/>
+  <rect x="40" y="112" width="54" height="24" rx="12" fill="none" stroke="#2563EB" stroke-width="1"/>
+  <text x="67" y="129" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10" fill="#60a5fa">DuckDB</text>
+
+  <rect x="104" y="112" width="46" height="24" rx="12" fill="#14b8a6" opacity="0.15"/>
+  <rect x="104" y="112" width="46" height="24" rx="12" fill="none" stroke="#14b8a6" stroke-width="1"/>
+  <text x="127" y="129" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10" fill="#14b8a6">SQL</text>
+
+  <rect x="160" y="112" width="84" height="24" rx="12" fill="#8b5cf6" opacity="0.15"/>
+  <rect x="160" y="112" width="84" height="24" rx="12" fill="none" stroke="#8b5cf6" stroke-width="1"/>
+  <text x="202" y="129" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10" fill="#a78bfa">8 KPI views</text>
+
+  <rect x="254" y="112" width="122" height="24" rx="12" fill="#f59e0b" opacity="0.15"/>
+  <rect x="254" y="112" width="122" height="24" rx="12" fill="none" stroke="#f59e0b" stroke-width="1"/>
+  <text x="315" y="129" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10" fill="#fbbf24">automated weekly</text>
+
+  <!-- right: KPI preview numbers -->
+  <g transform="translate(548, 28)">
+    <rect x="0" y="0" width="220" height="140" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="12" y="22" font-family="ui-monospace,monospace" font-size="10" fill="#64748b">2024 sample output</text>
+    <line x1="0" y1="30" x2="220" y2="30" stroke="#334155" stroke-width="1"/>
+    <text x="12" y="52" font-family="ui-monospace,monospace" font-size="11" fill="#94a3b8">YTD Revenue</text>
+    <text x="208" y="52" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" fill="#f8fafc">$3.56M</text>
+    <text x="12" y="74" font-family="ui-monospace,monospace" font-size="11" fill="#94a3b8">Gross Margin</text>
+    <text x="208" y="74" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" fill="#4ade80">59.6%</text>
+    <text x="12" y="96" font-family="ui-monospace,monospace" font-size="11" fill="#94a3b8">Avg Churn Rate</text>
+    <text x="208" y="96" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" fill="#fbbf24">3.2%</text>
+    <text x="12" y="118" font-family="ui-monospace,monospace" font-size="11" fill="#94a3b8">Transactions</text>
+    <text x="208" y="118" text-anchor="end" font-family="ui-monospace,monospace" font-size="11" fill="#f8fafc">1,378</text>
+  </g>
+</svg>
